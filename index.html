@@ -5923,7 +5923,7 @@
     if (s){
       var box = s.closest('[data-sacs]');
       [].slice.call(box.querySelectorAll('.sac')).forEach(function(o){ o.classList.toggle('on', o === s); });
-      var out = box.querySelector('[data-sacline]');
+      var out = box.querySelector('p[data-sacline]');
       if (out){ out.textContent = s.getAttribute('data-sacline') || ''; out.classList.add('on'); }
     }
   });
